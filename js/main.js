@@ -11,6 +11,9 @@
   // 1. Populate Dynamic Config Slots
   function applyConfigValues() {
     var map = {
+      day1Date: cfg.day1Date || "5th Dec",
+      day2Date: cfg.day2Date || "6th Dec",
+      timeIST: cfg.timeIST || "3:00 PM",
       academyName: cfg.academyName || "Krishna Gaur Personality School",
       trainerName: cfg.trainerName || "Krishna Gaur",
       legalFounderName: cfg.legalFounderName || "Bankey Bihari",

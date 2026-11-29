@@ -10,14 +10,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=20261127b" />
+  <link rel="stylesheet" href="css/styles.css?v=20261130" />
 </head>
 <body>
 
-  <!-- Top Strip (Only Free Live Webinar | 2 Days | Limited Seats — No Dates/Times) -->
+  <!-- Top Strip -->
   <div class="top-bar" role="region" aria-label="Webinar Info">
     <strong>FREE LIVE WEBINAR</strong>
     <span class="sep">|</span> 2 DAYS
+    <span class="sep">|</span> Next Webinar: <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span>
+    <span class="sep">|</span> <span data-config="timeIST">3:00 PM</span> IST
     <span class="sep" data-seat-limit>|</span> <span data-seat-limit>Limited Seats</span>
   </div>
 
@@ -42,7 +44,7 @@
         </h1>
 
         <div class="date-strip-box">
-          FREE LIVE WEBINAR &nbsp;|&nbsp; 2 DAYS <span data-seat-limit>&nbsp;|&nbsp; Limited Seats</span>
+          FREE LIVE WEBINAR &nbsp;|&nbsp; <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span> &nbsp;·&nbsp; <span data-config="timeIST">3:00 PM</span> IST <span data-seat-limit>&nbsp;|&nbsp; Limited Seats</span>
         </div>
       </div>
 
@@ -315,7 +317,7 @@
           <div class="form-card__head">
             <h2 id="mid-form-title">Book Your Free Seat for the 2-Day Live Webinar</h2>
             <div class="form-card__meta">
-              Free Live Webinar | 2 Days <span data-seat-limit>| Limited Seats</span>
+              Next Webinar: <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span> | <span data-config="timeIST">3:00 PM</span> IST <span data-seat-limit>| Limited Seats</span>
             </div>
           </div>
 
@@ -368,7 +370,7 @@
         <div class="days-grid">
           <article class="day-card">
             <div class="day-card__head">
-              <span>Day 1 of the Webinar</span>
+              <span>Day 1 · <span data-config="day1Date">5th Dec</span> · <span data-config="timeIST">3:00 PM</span> IST</span>
               <h3>Know Where You Stand</h3>
             </div>
             <div class="day-card__body">
@@ -385,7 +387,7 @@
 
           <article class="day-card day-card--two">
             <div class="day-card__head">
-              <span>Day 2 of the Webinar</span>
+              <span>Day 2 · <span data-config="day2Date">6th Dec</span> · <span data-config="timeIST">3:00 PM</span> IST</span>
               <h3>Learn the Pattern &amp; Daily Routine</h3>
             </div>
             <div class="day-card__body">
@@ -573,7 +575,7 @@
           <details class="faq-item">
             <summary>I work all day. Can I attend?</summary>
             <div class="faq-item__body">
-              <p>Yes. Both live sessions are scheduled in the evening after regular office hours, so working professionals can join comfortably. Exact session details will be shared on WhatsApp and email after you register.</p>
+              <p>Yes. The next live batch is on <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span> (Saturday &amp; Sunday) at <span data-config="timeIST">3:00 PM</span> IST, so working professionals can join comfortably from their phone or laptop.</p>
             </div>
           </details>
 
@@ -635,7 +637,7 @@
           <div class="form-card__head">
             <h3 id="bottom-form-title">Book Your Free Seat for the 2-Day Live Webinar</h3>
             <div class="form-card__meta">
-              Free Live Webinar | 2 Days <span data-seat-limit>| Limited Seats</span>
+              Next Webinar: <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span> | <span data-config="timeIST">3:00 PM</span> IST <span data-seat-limit>| Limited Seats</span>
             </div>
           </div>
 
@@ -703,8 +705,8 @@
   <!-- Sticky Mobile CTA Bar -->
   <div class="mobile-sticky-cta" id="mobile-sticky-cta" aria-label="Quick Webinar Registration">
     <div class="mobile-sticky-cta__text">
-      <strong>Free Live Webinar · 2 Days</strong>
-      <span>Limited Seats · Join Live</span>
+      <strong>Next Live: <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span></strong>
+      <span><span data-config="timeIST">3:00 PM</span> IST · Free · Limited Seats</span>
     </div>
     <button type="button" class="btn btn--primary" data-open-modal="modal-register">Book Free Seat</button>
   </div>
@@ -720,7 +722,7 @@
         <div>
           <h2 id="modal-reg-title">Book Your Free Seat for the 2-Day Live Webinar</h2>
           <div class="form-card__meta" style="margin-top: 0.2rem;">
-            Free Live Webinar | 2 Days <span data-seat-limit>| Limited Seats</span>
+            Next Webinar: <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span> | <span data-config="timeIST">3:00 PM</span> IST <span data-seat-limit>| Limited Seats</span>
           </div>
         </div>
         <button type="button" class="modal-close" aria-label="Close registration pop-up">&times;</button>
@@ -783,9 +785,9 @@
           </div>
 
           <div class="ty-step">
-            <small>Step 2 · Attend Both Days</small>
-            <h4>Plan to Attend Both Days of the Live Webinar</h4>
-            <p>Day 2 builds directly on Day 1. Keep an eye on your WhatsApp and email for the exact session link and reminder.</p>
+            <small>Step 2 · Save the Schedule</small>
+            <h4>Mark <span data-config="day1Date">5th Dec</span> &amp; <span data-config="day2Date">6th Dec</span> at <span data-config="timeIST">3:00 PM</span> IST</h4>
+            <p>Day 2 builds directly on Day 1. Join both days live—your session link and reminder will arrive on WhatsApp and email.</p>
           </div>
 
           <div class="ty-step">
@@ -992,7 +994,7 @@
     </div>
   </div>
 
-  <script src="js/config.js?v=20261128"></script>
-  <script src="js/main.js?v=20261128"></script>
+  <script src="js/config.js?v=20261130"></script>
+  <script src="js/main.js?v=20261130"></script>
 </body>
 </html>

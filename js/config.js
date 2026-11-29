@@ -10,7 +10,12 @@ window.WEBINAR_CONFIG = {
   legalFounderName: "Bankey Bihari",
   tagline: "Building Communication Skills. Transforming Personalities. Creating Confidence.",
 
-  // 2. Hero Headline Split-Test ("A" = launch default; test "B" or "C" via ?v=B or ?v=C)
+  // 2. Next Webinar Batch (Update these 3 values for each new batch)
+  day1Date: "5th Dec",
+  day2Date: "6th Dec",
+  timeIST: "3:00 PM",
+
+  // 3. Hero Headline Split-Test ("A" = launch default; test "B" or "C" via ?v=B or ?v=C)
   headlineVariant: "A",
   headlines: {
     A: "Stop Freezing in English. Discover the Speaking Grammar Nobody Taught You in This 2-Day Live Webinar.",
