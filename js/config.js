@@ -39,8 +39,8 @@ window.WEBINAR_CONFIG = {
   // 6. Contact & Grievance Details (auto-injected into Privacy Policy & Footer)
   supportEmail: "info@krishnagaurpersonalityschool.com",
   supportPhone: "+91 98XXXXXXXX",
-  websiteUrl: "https://krishnagaurpersonalityschool.com",
-  officeAddress: "Krishna Gaur Personality School, India",
+  websiteUrl: "https://www.brit.institute",
+  officeAddress: "Opposite MSJ College Post Office, Achnera Road, Anirudh Nagar, Bharatpur 321001 (Rajasthan)",
 
   // 7. Seat limit line toggle (set false if no real live seat cap applies)
   seatLimitNoticeEnabled: true
