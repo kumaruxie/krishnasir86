@@ -5,6 +5,8 @@
  */
 window.WEBINAR_CONFIG = {
   // 1. Academy & Trainer Identity
+  legalEntityName: "RK GROUP OF BRITISH LANGUAGE",
+  alsoKnownAs: "Brit English Academy and Krishna Gaur Personality School",
   academyName: "Krishna Gaur Personality School",
   trainerName: "Krishna Gaur",
   legalFounderName: "Bankey Bihari",
@@ -37,8 +39,8 @@ window.WEBINAR_CONFIG = {
   metaPixelId: "",
 
   // 6. Contact & Grievance Details (auto-injected into Privacy Policy & Footer)
-  supportEmail: "info@krishnagaurpersonalityschool.com",
-  supportPhone: "+91 98XXXXXXXX",
+  supportEmail: "britishinstitute.edu@gmail.com",
+  supportPhone: "9695689298",
   websiteUrl: "https://www.brit.institute",
   officeAddress: "Opposite MSJ College Post Office, Achnera Road, Anirudh Nagar, Bharatpur 321001 (Rajasthan)",
 

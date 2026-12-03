@@ -14,13 +14,15 @@
       day1Date: cfg.day1Date || "5th Dec",
       day2Date: cfg.day2Date || "6th Dec",
       timeIST: cfg.timeIST || "3:00 PM",
+      legalEntityName: cfg.legalEntityName || "RK GROUP OF BRITISH LANGUAGE",
+      alsoKnownAs: cfg.alsoKnownAs || "Brit English Academy and Krishna Gaur Personality School",
       academyName: cfg.academyName || "Krishna Gaur Personality School",
       trainerName: cfg.trainerName || "Krishna Gaur",
       legalFounderName: cfg.legalFounderName || "Bankey Bihari",
-      supportEmail: cfg.supportEmail || "info@krishnagaurpersonalityschool.com",
-      supportPhone: cfg.supportPhone || "+91 98XXXXXXXX",
-      websiteUrl: cfg.websiteUrl || "https://krishnagaurpersonalityschool.com",
-      officeAddress: cfg.officeAddress || "Krishna Gaur Personality School, India"
+      supportEmail: cfg.supportEmail || "britishinstitute.edu@gmail.com",
+      supportPhone: cfg.supportPhone || "9695689298",
+      websiteUrl: cfg.websiteUrl || "https://www.brit.institute",
+      officeAddress: cfg.officeAddress || "Opposite MSJ College Post Office, Achnera Road, Anirudh Nagar, Bharatpur 321001 (Rajasthan)"
     };
 
     Object.keys(map).forEach(function (key) {
@@ -28,6 +30,9 @@
         el.textContent = map[key];
         if (el.tagName === "A" && key === "supportEmail") {
           el.href = "mailto:" + map[key];
+        }
+        if (el.tagName === "A" && key === "supportPhone") {
+          el.href = "tel:+91" + map[key].replace(/\D/g, "").slice(-10);
         }
       });
     });
