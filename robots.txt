@@ -1,0 +1,34 @@
+# robots.txt for https://www.brit.institute/
+# Allows traditional search engines and AI search crawlers (GEO)
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bravebot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://www.brit.institute/sitemap.xml
